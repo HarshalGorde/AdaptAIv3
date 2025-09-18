@@ -1,0 +1,317 @@
+{
+  "lectureId": "math-basics-001",
+  "title": "Introduction to Algebra",
+  "duration": 300,
+  "teacher": {
+    "name": "Dr. Sarah",
+    "voice": "anushka",
+    "language": "en-IN"
+  },
+  "sequences": [
+    {
+      "id": 1,
+      "title": "Welcome and Introduction",
+      "duration": 30,
+      "steps": [
+        {
+          "stepId": 1,
+          "command": "speak",
+          "data": {
+            "text": "Welcome to today's mathematics lecture. I'm Dr. Sarah, and today we'll be exploring the fascinating world of algebra.",
+            "voiceName": "anushka",
+            "speakingRate": 1.0,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 2,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "wave",
+            "duration": 3,
+            "loop": false
+          },
+          "duration": 3
+        },
+        {
+          "stepId": 3,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Algebra",
+            "position": { "x": 0, "y": 2 },
+            "fontSize": 48,
+            "color": "#000000"
+          },
+          "duration": 5
+        },
+        {
+          "stepId": 4,
+          "command": "speak",
+          "data": {
+            "text": "Algebra is the branch of mathematics that uses symbols and letters to represent numbers and quantities in formulas and equations.",
+            "voiceName": "anushka",
+            "speakingRate": 0.9,
+            "pitch": 0.1,
+            "loudness": 1.0
+          },
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Basic Concepts",
+      "duration": 60,
+      "steps": [
+        {
+          "stepId": 5,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Variables: x, y, z",
+            "position": { "x": -3, "y": 1 },
+            "fontSize": 32,
+            "color": "#0066CC"
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 6,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "pointAtBoard",
+            "duration": 2,
+            "loop": false
+          },
+          "duration": 2
+        },
+        {
+          "stepId": 7,
+          "command": "speak",
+          "data": {
+            "text": "Variables are symbols that represent unknown values. We commonly use letters like x, y, and z.",
+            "voiceName": "anushka",
+            "speakingRate": 1.0,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 10
+        },
+        {
+          "stepId": 8,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Constants: 2, 5, -3",
+            "position": { "x": 2, "y": 1 },
+            "fontSize": 32,
+            "color": "#CC6600"
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 9,
+          "command": "speak",
+          "data": {
+            "text": "Constants are fixed values that don't change. Examples include 2, 5, and negative 3.",
+            "voiceName": "anushka",
+            "speakingRate": 1.0,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 10
+        },
+        {
+          "stepId": 10,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "gesture_explain",
+            "duration": 4,
+            "loop": false
+          },
+          "duration": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Example Problem",
+      "duration": 90,
+      "steps": [
+        {
+          "stepId": 11,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Solve: 2x + 5 = 13",
+            "position": { "x": -2, "y": 0 },
+            "fontSize": 36,
+            "color": "#000000"
+          },
+          "duration": 10
+        },
+        {
+          "stepId": 12,
+          "command": "speak",
+          "data": {
+            "text": "Let's solve this equation step by step. We need to find the value of x that makes this equation true.",
+            "voiceName": "anushka",
+            "speakingRate": 0.9,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 12
+        },
+        {
+          "stepId": 13,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Step 1: 2x + 5 - 5 = 13 - 5",
+            "position": { "x": -3, "y": -1 },
+            "fontSize": 28,
+            "color": "#0066CC"
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 14,
+          "command": "speak",
+          "data": {
+            "text": "First, we subtract 5 from both sides to isolate the term with x.",
+            "voiceName": "anushka",
+            "speakingRate": 0.9,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 10
+        },
+        {
+          "stepId": 15,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Step 2: 2x = 8",
+            "position": { "x": -2, "y": -2 },
+            "fontSize": 28,
+            "color": "#0066CC"
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 16,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "nod_approval",
+            "duration": 2,
+            "loop": false
+          },
+          "duration": 2
+        },
+        {
+          "stepId": 17,
+          "command": "speak",
+          "data": {
+            "text": "Good! Now we have 2x equals 8. Next, we divide both sides by 2.",
+            "voiceName": "anushka",
+            "speakingRate": 1.0,
+            "pitch": 0.1,
+            "loudness": 1.0
+          },
+          "duration": 10
+        },
+        {
+          "stepId": 18,
+          "command": "writeOnBoard",
+          "data": {
+            "text": "Step 3: x = 4",
+            "position": { "x": -1, "y": -3 },
+            "fontSize": 28,
+            "color": "#00AA00"
+          },
+          "duration": 8
+        },
+        {
+          "stepId": 19,
+          "command": "speak",
+          "data": {
+            "text": "Perfect! The solution is x equals 4. Let's verify by substituting back into the original equation.",
+            "voiceName": "anushka",
+            "speakingRate": 1.0,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 12
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Conclusion",
+      "duration": 30,
+      "steps": [
+        {
+          "stepId": 20,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "turnToAudience",
+            "duration": 2,
+            "loop": false
+          },
+          "duration": 2
+        },
+        {
+          "stepId": 21,
+          "command": "speak",
+          "data": {
+            "text": "That concludes our introduction to algebra. Remember, practice makes perfect. Try solving similar problems on your own!",
+            "voiceName": "anushka",
+            "speakingRate": 0.9,
+            "pitch": 0.0,
+            "loudness": 1.0
+          },
+          "duration": 15
+        },
+        {
+          "stepId": 22,
+          "command": "playAnimation",
+          "data": {
+            "animationName": "wave_goodbye",
+            "duration": 3,
+            "loop": false
+          },
+          "duration": 3
+        }
+      ]
+    }
+  ],
+  "animations": {
+    "wave": {
+      "description": "Friendly wave gesture",
+      "duration": 3,
+      "trigger": "greeting"
+    },
+    "pointAtBoard": {
+      "description": "Point at the whiteboard",
+      "duration": 2,
+      "trigger": "explanation"
+    },
+    "gesture_explain": {
+      "description": "Hand gestures while explaining",
+      "duration": 4,
+      "trigger": "explanation"
+    },
+    "nod_approval": {
+      "description": "Nodding in approval",
+      "duration": 2,
+      "trigger": "positive_feedback"
+    },
+    "turnToAudience": {
+      "description": "Turn to face the audience",
+      "duration": 2,
+      "trigger": "engagement"
+    },
+    "wave_goodbye": {
+      "description": "Wave goodbye",
+      "duration": 3,
+      "trigger": "conclusion"
+    }
+  }
+}
